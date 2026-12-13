@@ -4,7 +4,7 @@
 
 <p align="center">在桌面上整理项目，用圆盘打开和归档文件。九项功能都能单独开关。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.4.0/Maasdocks-0.4.0-win-x64-portable.zip"><strong>下载 0.4.0 正式版 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">更新与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.4.1/Maasdocks-0.4.1-win-x64-portable.zip"><strong>下载 0.4.1 正式版 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">更新与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![Maasdocks 功能中心，示范只启用收藏](assets/features-040.png)
 
@@ -32,7 +32,7 @@
 
 ## 让速览跟着文件大小变化
 
-选中文件按空格。横版和竖版 PDF 可以自动调整窗口比例，在「速览设置」中拖动滑杆可设占屏上限。点击「适宽」放大文字，Ctrl + 0 恢复整页。看 EML 和 MSG 邮件时点正文图或附件图放大，左右键切换，Esc 回到原文。联网图片默认关闭。
+选中文件按空格。速览根据首屏内容确定尺寸后再显示，读取时可按 Esc 取消。横版和竖版 PDF 可以自动调整窗口比例，在「速览设置」中拖动滑杆可设占屏上限。点击「适宽」放大文字，Ctrl + 0 恢复整页。看 EML 和 MSG 邮件时点正文图或附件图放大，左右键切换，Esc 回到原文。联网图片默认关闭。
 
 <p align="center"><img src="assets/preview-040.png" width="29%" alt="竖版 PDF 第 13 页"> <img src="assets/mail-040.png" width="59%" alt="邮件里的正文图与图片附件"></p>
 
@@ -54,7 +54,7 @@
 
 1. 使用 Windows 10 或 11 x64，准备 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。
 2. 升级前保存布局快照，从托盘退出旧版。需要迁移的用户请在原程序中先保存布局，再暂停该程序的桌面管理。
-3. [下载 ZIP](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.4.0)，完整解压到固定目录。运行 `Maasdocks\Maasdocks.exe`，保留全部子目录。无需另装 Python 或 QuickLook。
+3. [下载 ZIP](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.4.1)，完整解压到固定目录。运行 `Maasdocks\Maasdocks.exe`，保留全部子目录。无需另装 Python 或 QuickLook。
 4. 快捷键冲突时以托盘和应用设置为准。Everything 搜索需要本机安装对应应用，OCR 需要 Windows 的识别语言组件。
 
 [查看历史版本](CHANGELOG.md)　·　[常用快捷键、恢复方式和文件操作说明](QUICKSTART.md)
