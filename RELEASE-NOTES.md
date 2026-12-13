@@ -1,22 +1,28 @@
-# Maasdocks 0.4.1
+# Maasdocks 0.5.0
 
-2026-12-13 · 正式版 · Windows 10 / 11 x64
+2026-12-14 · 正式版 · Windows 10 / 11 x64
 
-## 修复打开速览时的闪烁
+## 直接在桌面上工作
 
-- **首次显示**　按空格后，速览先根据页面、图片和工具栏确定位置与尺寸，再显示预览。打开竖版 PDF 时不再先弹出横向空窗口。
-- **换文件和翻页**　从横版切到竖版时，窗口的位置和大小一起更新。快速连续切换时，标题和内容保持对应。手动拖动窗口边缘后，同一份 PDF 翻页保留手动尺寸。
-- **慢文件**　读取较慢时才显示提示。可以按 Esc 取消。在原列表再次按空格也可关闭，读取完成后不会重新弹出窗口。收藏列表会忽略长按空格产生的重复按键。
-- **窗口偏好**　进入「速览设置 → 预览窗口」，打开「适应文件比例」，拖动「占屏上限」至 45% 到 100% 之间。默认 94%。看竖版文档想放大文字时可选择「PDF 默认适宽显示」，按 Ctrl + 0 返回整页。
+- **新建分区**　在 Windows 桌面空白处右击，点「新建分区」，在标题栏输入名称。用鼠标拖动和缩放即可完成布局。Windows 11 可能要先展开「显示更多选项」。
+- **整页切换**　右击桌面选择「桌面页」，可新建页面、跳转或设置本页壁纸。把桌面图标或分区拖到屏幕边缘，停留后可带到另一页。在桌面按 Alt + ← / → 或 Alt + 滚轮直接切换。不同页面可以保存不同的文件、文件夹、分区和背景，已打开的应用保持原样。短时间内切回卷起的分区时，程序会复用标题栏和玻璃背景，减少等待。
+- **叠放标题栏**　把标题拖到另一个标题栏上，停留约 340 毫秒。看到并排标签后松开，两个分区会合并并选中新移入的标签。移开、按 Esc 或按住 Ctrl 可避免合并。卷起的分区和文件夹映射也适用。
+- **设置入口**　默认进入「功能中心」，移除单独的布局编辑页。「备份与恢复」保留快照、排列预设和迁移入口。
 
-## 升级
+## 小屏与缩放
 
-已经安装的用户请先保存布局快照，从托盘退出旧版。将 ZIP 完整解压到固定目录，运行 `Maasdocks\Maasdocks.exe`，保留全部子目录。需要 .NET Framework 4.8 与 Microsoft Edge WebView2 运行时。详细用法见 [快速上手](https://github.com/Utopian1025/Docks-releases/blob/main/QUICKSTART.md)。
+「功能中心」右上方可选择**紧凑、标准、宽松**。默认紧凑，常规尺寸为 1016 × 620 个逻辑单位。窗口按当前显示器的工作区、缩放比例和任务栏位置调整。特别窄的窗口会把功能开关改排为两列。窄屏自动收起左侧文字，常用操作保持可用。收藏、迁移、文件工具和 AI 工具工坊也调整了小窗口布局。
 
-[下载 Windows x64 便携版](https://github.com/Utopian1025/Docks-releases/releases/download/v0.4.1/Maasdocks-0.4.1-win-x64-portable.zip)　·　[校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.4.1/Maasdocks-0.4.1-win-x64-portable.zip.sha256)　·　[0.4.0 的功能与迁移说明](https://github.com/Utopian1025/Docks-releases/blob/main/history/v0.4.0.md)
+## 更新前后
 
-ZIP 共 201,451,990 字节，SHA-256 为 `01d8836452c94a890a8f9d52b0bdcf7c96ba01ac2470e39e8157a38ce87a1bdc`。两个主程序未签名。可在 PowerShell 中核对下载文件。
+1. 升级前先保存当前布局，从托盘退出旧版。完整解压到新目录，再运行 `Maasdocks\Maasdocks.exe`。保留所有子目录。主程序和工具程序尚未签名。
+2. 若只想使用收藏或速览，到「功能中心」关闭「桌面分区」。需要桌面整页切换时，在「外观与交互 → 桌面页面」开启「管理未归组桌面图标」。在此处还可设置右键入口、页码提示和壁纸滑动效果。
+3. 跨电脑迁移前备份资料和布局。布局快照不包含文件内容。详见[快速上手](https://github.com/Utopian1025/Docks-releases/blob/main/QUICKSTART.md)。
+
+[下载 Windows x64 便携版](https://github.com/Utopian1025/Docks-releases/releases/download/v0.5.0/Maasdocks-0.5.0-win-x64-portable.zip)　·　[校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.5.0/Maasdocks-0.5.0-win-x64-portable.zip.sha256)
+
+ZIP 共 201,467,578 字节，SHA-256 为 `6a43f24444384274c6212b8c05ac6f7352ce38e9869c929bc23cfc29e0403ab8`。下载后可在 PowerShell 中核对。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\Maasdocks-0.4.1-win-x64-portable.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\Maasdocks-0.5.0-win-x64-portable.zip
 ```

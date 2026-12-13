@@ -4,9 +4,9 @@
 
 <p align="center">在桌面上整理项目，用圆盘打开和归档文件。九项功能都能单独开关。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.4.1/Maasdocks-0.4.1-win-x64-portable.zip"><strong>下载 0.4.1 正式版 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">更新与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.5.0/Maasdocks-0.5.0-win-x64-portable.zip"><strong>下载 0.5.0 正式版 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">更新与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
-![Maasdocks 功能中心，示范只启用收藏](assets/features-040.png)
+![Maasdocks 功能中心，紧凑模式可同时查看九个功能开关](assets/features-050.png)
 
 ## 先选自己需要的功能
 
@@ -21,13 +21,22 @@
 - **归档**　选中文件后右拖只显示文件夹。停在目录上会展开下一层，**在目标上松开右键会移动原文件**。移至空白处松开或按 Esc 取消。
 - **调整**　圆盘直径、图标、每页数量、起始方位、转向、透明度、名称、动效与手势时间都能调整。支持即时预览和恢复默认。
 
-## 同一块桌面放多个项目
+## 在桌面整理项目
+
+右击 Windows 桌面空白处，点「新建分区」，直接输入名称。拖动标题定位，拖边缘改变大小。也可选「桌面页 → 映射文件夹」连接一个真实目录。Windows 11 可能需要展开「显示更多选项」。
+
+- **切换整页**　在桌面按 Alt + ← / → 或按住 Alt 滚动滚轮，让分区和未归组的图标一起翻页。用「桌面页」直接跳转，也可给每页配不同的壁纸。切回原页时，项目仍在原来的位置。短时间内返回卷起的分区，标题栏与玻璃背景能一起恢复。
+- **叠放标题**　向另一条标题栏拖动，稍停，等并排标签出现再松开。按住 Ctrl 可只移动，按 Esc 取消。
+
+![两个标题栏悬停合并时的预览](assets/merge-050.png)
+
+## 将文件夹与普通分区合到一起
 
 ![合并后的四个标签和文件夹映射](assets/tabs-040.png)
 
-- **合为标签**　把一个分区的标题拖到另一个分区，出现合并提示后松开。拖动标签重排，拖出恢复独立分区，Ctrl + Tab 切换。普通分区与文件夹映射可以放在一起。
+- **切换标签**　拖动标签重排，拖出恢复独立分区，Ctrl + Tab 切换。普通分区与文件夹映射可以放在一起。
 - **收纳文件**　拖到收缩条，等分区展开后再放入。普通分区保存引用，映射默认复制，按住 Shift 放入映射会移动原件。F2 直接更名，右击使用系统命令。
-- **映射与翻页**　按 Ctrl + Alt + P 临时调出文件夹映射，Ctrl + E 用 Everything 搜索当前目录。桌面按 Alt + 左右方向键或 Alt + 滚轮换页。选中文件按空格速览。
+- **临时访问**　按 Ctrl + Alt + P 临时调出文件夹映射，Ctrl + E 用 Everything 搜索当前目录。选中文件按空格速览。
 - **迁移**　在原电脑上备份 Fences 布局，进入「功能中心 → 从 Fences 迁移」。可预览、补齐映射、合并标签、保存快照和撤回。原版备份不含文件本身。请核对 Fences 6 的标签和页码，未识别的关系可在预览中手动组合。[查看迁移步骤和兼容范围](QUICKSTART.md#从-fences-迁移)
 
 ## 让速览跟着文件大小变化
@@ -50,11 +59,17 @@
 
 ![工具工坊中的本地规则和试跑结果](assets/workshop-030.png)
 
+## 在笔记本上使用
+
+「功能中心」右上方可切换紧凑、标准、宽松三档。默认使用紧凑模式。主窗口按显示缩放和任务栏位置适配可用空间，窄屏自动收起导航文字。窗口宽度低于 716 个逻辑单位时，紧凑模式自动改成两列。小屏使用收藏或 AI 工具工坊时，保存和运行按钮仍可触达。
+
+![深色紧凑模式，716 × 416 的主窗口示例](assets/compact-050.png)
+
 ## 安装与升级
 
 1. 使用 Windows 10 或 11 x64，准备 .NET Framework 4.8 和 Microsoft Edge WebView2 运行时。
 2. 升级前保存布局快照，从托盘退出旧版。需要迁移的用户请在原程序中先保存布局，再暂停该程序的桌面管理。
-3. [下载 ZIP](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.4.1)，完整解压到固定目录。运行 `Maasdocks\Maasdocks.exe`，保留全部子目录。无需另装 Python 或 QuickLook。
+3. [下载 ZIP](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.5.0)，完整解压到固定目录。运行 `Maasdocks\Maasdocks.exe`，保留全部子目录。无需另装 Python 或 QuickLook。
 4. 快捷键冲突时以托盘和应用设置为准。Everything 搜索需要本机安装对应应用，OCR 需要 Windows 的识别语言组件。
 
 [查看历史版本](CHANGELOG.md)　·　[常用快捷键、恢复方式和文件操作说明](QUICKSTART.md)
