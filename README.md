@@ -4,9 +4,9 @@
 
 <p align="center">用 DeskLayer 整理桌面，用 Orbit 查找、打开和归档文件。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.6.0/Maasdocks-0.6.0-win-x64-Setup.exe"><strong>下载 0.6.0 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.6.1/Maasdocks-0.6.1-win-x64-Setup.exe"><strong>下载 0.6.1 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
-![Maasdocks 总览，左侧选择功能，右侧进行设置与搜索](assets/overview-060.png)
+![Maasdocks 总览，左侧选择功能，右侧进行设置与搜索](assets/overview-061.png)
 
 ## 挑选日常要用的功能
 
@@ -37,7 +37,7 @@
 ![Orbit 工具箱，八个工具都可单独开关](assets/tools-060.png)
 
 - **速览**　选中文件按空格。PDF 左侧是缩略图，正文连续滚动。可查看常见 Office 版式、带图邮件和图片。云端占位文件可按需取回。
-- **AI 阅读和翻译**　在速览里核对当前页或整份材料。扫描 PDF 可先离线识字，Ctrl + T 翻译。问文档可追问、核对出处，或选择收入合同五步审阅。涉及敏感资料时请先检查发送范围，确认有权限后再发送。
+- **AI 阅读和翻译**　在速览里核对当前页或整份材料。扫描 PDF 可先离线识字，按 Ctrl + T 选择本机或在线翻译。请对照原件核实金额、日期和否定条件。问文档可追问、核对出处，或选择收入合同五步审阅。涉及敏感资料时请先检查发送范围，确认有权限后再发送。
 - **截图与翻译**　Ctrl + Alt + A 截图，Ctrl + Alt + O 识字，Ctrl + Alt + T 翻译。可将译文覆盖到图片上，或在独立对照窗中核对原文和译文。
 - **文件工具**　批量压缩、解压、按 Excel 层级建目录、生成资料清单、转换 PDF。文件变更前请先核对路径与同名处理。
 - **屏幕助手与工具工坊**　可按文字指令规划普通窗口操作，或保存可重复运行的工具。支持本机处理，也可另选外部服务。执行前请核对计划，按 Esc 停止后续操作。
@@ -46,6 +46,8 @@
 
 适用于 Windows 10 / 11 x64，需要 .NET Framework 4.8 与 Edge WebView2。无需另装 Python。OCR 依赖相应的 Windows 语言组件。部分转换依赖本机 Office 或 WPS。在线服务需要用户自行提供相应的账号、授权或凭证。
 
-首次使用或从 0.5.0 解压版过渡，请保存布局、完成文件操作，在原账户运行一次 [安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.6.0)。此后从「总览 → 检查更新」或托盘获取新版。安装程序还没有 Windows 发布者证书。可核对发行页的 SHA‑256。
+**0.6.0 用户**　如检查更新时提示无法连接 GitHub，请在原账户运行 [0.6.1 安装程序](https://github.com/Utopian1025/Docks-releases/releases/download/v0.6.1/Maasdocks-0.6.1-win-x64-Setup.exe)，选择「升级并启动」。保留分区和收藏，无需卸载。
+
+首次使用或从 0.5.0 解压版过渡，请保存布局、完成文件操作，在原账户运行一次 [安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.6.1)。此后从「总览 → 检查更新」或托盘获取新版。安装程序还没有 Windows 发布者证书。可核对发行页的 SHA‑256。
 
 [历史版本](CHANGELOG.md)　·　[快捷键、迁移、隐私与恢复](QUICKSTART.md)
