@@ -4,7 +4,7 @@
 
 <p align="center">整理 Windows 桌面，随手归档文件，在项目资料里查找原文。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.1/Maasdocks-0.8.1-win-x64-Setup.exe"><strong>下载 0.8.1 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.2/Maasdocks-0.8.2-win-x64-Setup.exe"><strong>下载 0.8.2 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![左侧导航和右侧详情。DeskLayer、Orbit、Atlas 分别开关](assets/overview-070.png)
 
@@ -13,6 +13,8 @@
 ## 随屏协作 · 看位置，或帮你操作
 
 按 **Ctrl + Alt + U**，选「指给我看」询问控件位置。需要实际操作时，换成「帮我操作」，检查允许访问的窗口和模型后再开始。可一次选择五个普通窗口。移动鼠标可暂停，按 Esc 停止。支持 WorkBuddy 和自定义模型接口，无需 ChatGPT 账户。开始时会把目标、可见的短文字和必要的操作记录交给所选模型。图像和本机 OCR 另行开启。[连接本机或外部模型](QUICKSTART.md#随屏协作)
+
+**实验功能 · 千问实时**　想边看边问时，选择一扇普通窗口，点「实时看屏」，确认后才共享麦克风声音和窗口画面。可随时改口，按 Esc 停止。点击「带入指令」可把最后一句话转成可编辑的任务。另可单次授权语音翻页。每次最长 90 秒，每秒最多一帧，可能计费。本版已用模拟服务与合成语音检验，尚未用百炼实网与实体麦克风验证。[如何开始和结束共享](QUICKSTART.md#千问实时看屏)
 
 在 Excel 或 PowerPoint 里选中普通图表，只选当前窗口，问「用蓝色圈出图例位置的入口」，再试「改成柱状图，图例放在下方」。核对后点「应用修改」。操作前请确认 Office 的自动保存设置。[试一次图表操作](QUICKSTART.md#在-office-里试一次)
 
@@ -26,12 +28,13 @@
 | 已有的服务 | 连接方式 | 随屏协作能用的输入 |
 | --- | --- | --- |
 | WorkBuddy 桌面版 | 选「WorkBuddy」，点「一键连接」。桌面账户已登录时，腾讯组件仍可能要求另外授权 | 文字，可选窗口图像 |
+| 千问实时 | 选「千问实时」，填写百炼北京业务空间 ID 和对应的 API Key，点「保存并测试连接」 | 普通对话。主动共享时可用麦克风和连续窗口画面 |
 | DeepSeek、豆包、WorkBuddy 云任务 | 在「总览 → 常规设置 → AI 服务」完成所用服务的配置，再回到面板选择 | 文字 |
 | 自己的在线或本机模型 | 选「自定义接口」，按服务说明填入完整地址和模型名，再点「保存并测试连接」。可预填 Claude 或本机 Ollama 的地址 | 文字。图像需要所选接口和模型都支持 |
 
 已用 WorkBuddy 桌面组件和本机 Qwen 分别完成跨测试窗口取号、填写与核对。本机 Qwen 也实测了 Excel、PowerPoint 图表调整。其余接口尚未逐项做同样的真实模型测试。安装程序不含通用大模型，外部服务可能收费。
 
-面板使用选定的普通窗口。本机听写需主动开启，识别成完整句子后再处理。请在测试副本上先试，避开账号、支付和客户资料。已经执行的操作不会随停止自动撤销。
+普通模式使用选定的窗口。本机听写需主动开启，识别成完整句子后再处理。实时共享请先移开私人资料并征得在场人员同意。请在测试副本上先试，避开账号、支付和客户资料。已经执行的操作不会随停止自动撤销。
 
 </details>
 
@@ -86,6 +89,6 @@
 
 Windows 10 / 11 x64，需要 .NET Framework 4.8 和 Microsoft Edge WebView2。识字使用 Windows 语言组件，部分文档转换需要本机 Office 或 WPS。
 
-点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.8.1)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
+点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.8.2)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
 
 [历史版本](CHANGELOG.md)　·　[操作、迁移、隐私与恢复](QUICKSTART.md)
