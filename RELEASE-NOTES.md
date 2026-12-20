@@ -1,23 +1,20 @@
-# Maasdocks 0.7.0
+# Maasdocks 0.8.0
 
-[下载 Windows x64 安装程序](https://github.com/Utopian1025/Docks-releases/releases/download/v0.7.0/Maasdocks-0.7.0-win-x64-Setup.exe)　·　[校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.7.0/Maasdocks-0.7.0-win-x64-Setup.exe.sha256)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/main/QUICKSTART.md)
+[下载 Windows x64 安装程序](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.0/Maasdocks-0.8.0-win-x64-Setup.exe)　·　[校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.0/Maasdocks-0.8.0-win-x64-Setup.exe.sha256)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/main/QUICKSTART.md)
 
-## 三个入口，各自开关
+## 让 AI 在选定窗口里帮忙
 
-桌面整理用 DeskLayer，访问收藏和归档用 Orbit，查找资料用 Atlas。三个模块都有「外观」和「设置」。全局组合键、手势和当前生效状态集中在「快捷键」。首次安装或升级后，第一次打开主窗口会进入上手指南。以后可从总览重新打开。
+按 **Ctrl + Alt + U**，可以先问「这个开关在哪里」，看到位置后再说「帮我打开」。如果需要在两个窗口之间登记资料，点「＋ 窗口」，告诉助手从哪里读、填到哪里、怎样核对结果。它会逐步观察界面，遇到变化重新判断。快捷键可改，原有的 **Ctrl + Alt + D** 仍留给 Orbit。
 
-- **Orbit**　默认按 Ctrl + Alt + D 或右键拖动。外环上方切换分组，下方执行工具。上下使用同一底色与线条图标。显示项、顺序和名称可以分开调。把常驻按钮拖到屏幕侧边，指向细条即可展开。拖入文件时请核对目标目录，松开可能移动原件。
-- **DeskLayer**　标签默认放在标题栏，指向立即切换。可以改用点击，或把标签移到内容区。翻页默认保持系统壁纸不动，分区和受管图标一起滑动。可让指定分区跨页保留。
-- **Atlas**　默认双击 Ctrl，或按 Ctrl + Alt + F。在「聚焦」「详表」「全文」之间保留关键词。详表支持多列、筛选、书签和导出。多选后按 F2 批量改名，预览逐行结果、调整序号、检查冲突。请先备份重要文件。
-- **快捷键**　Peek 不再额外占用 Ctrl + Alt + D。已有自定义圆盘组合键会保留。可在工具箱试测组合键。其他程序也监听双 Ctrl 时，两个窗口可能同时打开，请只留一处监听。
+- **模型可换**　支持 WorkBuddy 桌面组件、DeepSeek、豆包、WorkBuddy 云任务和自定义接口。自定义地址支持 Chat Completions、Claude Messages 和 Ollama Chat 格式。可使用已有的本机模型服务，无需 ChatGPT 账户。模型和服务授权另备。WorkBuddy 的桌面登录有时还需腾讯组件单独授权。
+- **看得见进度**　可以查看本次任务记录、补充要求，或用 Windows 本机语音识别听写。可选本机 OCR，支持视觉的通道可以附上所选窗口的图像。语音和图像不会默认开启。
+- **随时接手**　移动鼠标或按键可暂停，按 Esc 停止。鼠标点位、替换原文等步骤需要手动复核。已执行的动作不会撤销。请留在现场核对实际结果，登录、支付、删除和发送等由你处理。
 
-## 在指定项目里找正文
+开始后，指令、可见的短文字、控件名称和必要的任务记录会交给所选模型。仅在你打开图像选项后发送选定窗口的画面。请勿用于敏感窗口。外部服务可能计费，识别质量、操作范围和响应时间取决于所选服务、目标应用和电脑环境。
 
-到「Atlas → 设置 → 正文索引」添加项目文件夹。默认未选目录。可直接提取的文字先进入本机索引，扫描页和图片随后做 OCR。已入库的内容随时可搜。监视开启后，新增和修改的文件会陆续更新。重启、定时检查或通知丢失时会核对文件信息。
+## 改善更新下载
 
-- **资源与隐私**　支持设置磁盘预算、切换扫描速度、检查单个文件和清理索引。索引保留可搜索的文字及位置，压缩不能替代加密。启用前请确认资料可在本机留存。OCR 需要相应的 Windows 语言组件。
-- **项目问答**　试着问「A 公司与 B 客户历年的合同」。先用本机查找，按年份核对来源、页码和待复核项。范围、格式、识字错误、索引上限和措辞都会影响结果。命中清单不能证明资料齐全。
-- **外部 AI**　在「总览 → AI 服务」按引导连接。WorkBuddy 可检测受支持的桌面组件并验证回传，可能仍需单独的官方授权。项目研读可分批、转后台、暂停或停止。选择发送后，问题和确认过的片段或正文会交给所选服务。只发送有权共享的资料。已发出的内容不能撤回。任务只保留在当前运行期间。
+升级时先核对本机已有组件。新的下载器会把较长的数据段分开传输，遇到暂时中断可在本次下载内从断点重试。安装前仍要验证签名清单和完整安装包。此改动在升级到 0.8.0 后生效。
 
 ## 升级与校验
 
@@ -26,5 +23,5 @@
 Windows 10 / 11 x64，需要 .NET Framework 4.8 与 Microsoft Edge WebView2。部分文档转换需要 Office 或 WPS。更新清单带签名，安装程序尚无 Windows 发布者证书。安装包 SHA-256 如下。
 
 ```text
-f5aecc39191dcf3d238bfb0f9aa7805d44914f3dd02ae078f70826004256c233  Maasdocks-0.7.0-win-x64-Setup.exe
+7522e82a7bde7ee110fe148c6d6f92c640f66acc9e7f09ecf2ffd73cf0ad9bf0  Maasdocks-0.8.0-win-x64-Setup.exe
 ```

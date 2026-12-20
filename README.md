@@ -4,11 +4,15 @@
 
 <p align="center">整理 Windows 桌面，随手归档文件，在项目资料里查找原文。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.7.0/Maasdocks-0.7.0-win-x64-Setup.exe"><strong>下载 0.7.0 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.0/Maasdocks-0.8.0-win-x64-Setup.exe"><strong>下载 0.8.0 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![左侧导航和右侧详情。DeskLayer、Orbit、Atlas 分别开关](assets/overview-070.png)
 
 首次安装或更新后打开主窗口，会出现分步上手指南。也可以在「总览」中随时重看。只想用圆盘时，选择「仅用圆盘」。只想搜索时，打开 Atlas，关闭其他模块和不需要的工具。各模块保留个人设置。
+
+## 随屏协作 · 看位置，或帮你操作
+
+按 **Ctrl + Alt + U**，选「指给我看」询问控件位置。需要实际操作时，换成「帮我操作」，检查允许访问的窗口和模型后再开始。可一次选择五个普通窗口。移动鼠标可暂停，按 Esc 停止。支持 WorkBuddy 和自定义模型接口，无需 ChatGPT 账户。开始时会把目标、可见的短文字和必要的操作记录交给所选模型。图像和本机 OCR 另行开启。[连接本机或外部模型](QUICKSTART.md#随屏协作)
 
 ## Orbit · 在指针旁访问和归档文件
 
@@ -61,6 +65,6 @@
 
 Windows 10 / 11 x64，需要 .NET Framework 4.8 和 Microsoft Edge WebView2。识字使用 Windows 语言组件，部分文档转换需要本机 Office 或 WPS。
 
-点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.7.0)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
+点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.8.0)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
 
 [历史版本](CHANGELOG.md)　·　[操作、迁移、隐私与恢复](QUICKSTART.md)

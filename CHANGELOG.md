@@ -1,6 +1,10 @@
+# 0.8.0 · 2026-12-21
+
+Ctrl + Alt + U 呼出随屏协作。可在选定的窗口之间指示位置、填写、核对结果，随时接管或停止。支持本机听写、本机 OCR、视觉模型与自定义模型接口。更新器增加分段下载和临时中断续传。[安装与校验](RELEASE-NOTES.md) · [快速上手](QUICKSTART.md)
+
 # 0.7.0 · 2026-12-20
 
-新增独立的 Atlas 与项目全文检索、扫描件 OCR、分批项目研读、F2 批量重命名。Orbit 外环统一图标和配色，分类与工具分开排序。DeskLayer 标题栏支持指向切换，翻页默认固定壁纸。新增上手引导和快捷键中心。默认 Ctrl + Alt + D 呼出 Orbit，双击 Ctrl 调出 Atlas。[安装与校验](RELEASE-NOTES.md) · [快速上手](QUICKSTART.md)
+新增独立的 Atlas 与项目全文检索、扫描件 OCR、分批项目研读、F2 批量重命名。Orbit 外环统一图标和配色，分类与工具分开排序。DeskLayer 标题栏支持指向切换，翻页默认固定壁纸。新增上手引导和快捷键中心。默认 Ctrl + Alt + D 呼出 Orbit，双击 Ctrl 调出 Atlas。[安装与校验](history/v0.7.0.md) · [快速上手](QUICKSTART.md)
 
 # 0.6.1 · 2026-12-19
 
