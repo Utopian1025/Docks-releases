@@ -4,7 +4,7 @@
 
 <p align="center">整理 Windows 桌面，随手归档文件，在项目资料里查找原文。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.2/Maasdocks-0.8.2-win-x64-Setup.exe"><strong>下载 0.8.2 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.3/Maasdocks-0.8.3-win-x64-Setup.exe"><strong>下载 0.8.3 安装程序 · Windows x64</strong></a>　 · 　<a href="QUICKSTART.md">快速上手</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![左侧导航和右侧详情。DeskLayer、Orbit、Atlas 分别开关](assets/overview-070.png)
 
@@ -89,6 +89,12 @@
 
 Windows 10 / 11 x64，需要 .NET Framework 4.8 和 Microsoft Edge WebView2。识字使用 Windows 语言组件，部分文档转换需要本机 Office 或 WPS。
 
-点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.8.2)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
+**安装目录可以自己选。** 点「浏览」选一个位置，或直接输入完整路径。手动更换安装目录时点「迁移并启动」，原来的分区、收藏和设置会保留。应用内更新会沿用当前目录。
+
+<p align="center"><img src="assets/setup-083.png" width="523" alt="Maasdocks 安装程序，可浏览或编辑安装目录，也可取消添加到开始菜单"></p>
+
+如果当前账户不能写入安装目录，可在同一窗口更改位置并重试。若只是开始菜单受限，会跳过快捷方式，仍可从安装目录打开 `Maasdocks.exe`。
+
+点击「总览 → 检查更新」或托盘中的更新命令。如旧版连接失败或正从解压版迁移，请先保存布局、完成正在进行的文件操作，在原账户运行[安装程序](https://github.com/Utopian1025/Docks-releases/releases/tag/v0.8.3)。无需先卸载。更新清单带签名。安装程序尚无 Windows 发布者证书，下载后可核对 [SHA-256](RELEASE-NOTES.md)。
 
 [历史版本](CHANGELOG.md)　·　[操作、迁移、隐私与恢复](QUICKSTART.md)
