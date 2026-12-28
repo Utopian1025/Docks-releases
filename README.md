@@ -4,9 +4,11 @@
 
 <p align="center">在 Windows 上整理桌面、归档资料、查找文件。14 个功能，按需安装。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Setup.exe"><strong>下载完整版 0.8.6</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe"><strong>下载完整版 0.8.7</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![总览示例，Aster 和 Atlas 开启，DeskLayer、Harbor 和资料清单已安装但关闭，其他功能可按需安装](assets/overview-086.png)
+
+**0.8.7 新增**　[定位快捷键占用程序](QUICKSTART.md#查出哪个程序占用了快捷键)　·　[手动摆放桌面图标](QUICKSTART.md#文件操作)　·　[贴边竖向收藏栏](QUICKSTART.md#aster-收藏和-orbit-圆盘)
 
 ## 从一项功能开始
 
@@ -33,7 +35,9 @@
 | 预览再决定是否打开 | 开启 **速览**，选中文件后按空格。支持多页 PDF、常见 Office 文档、邮件、图片和压缩包。 |
 | 识字和翻译 | 开启 **截图与翻译**。Ctrl + Alt + A 截图，Ctrl + Alt + O 识字，Ctrl + Alt + T 翻译。可在图片上看译文或分栏对照。 |
 
-快捷键被其他应用占用时，打开「快捷键」修改。工具箱可检测当前能否注册组合键，无法覆盖其他软件自行监听的每种手势。
+## 快捷键被哪个程序占用了？
+
+打开「工具箱 → 快捷键冲突检查」，选键后点「检测」。可以先看设置线索，或点「定位占用程序」，按提示再按一次。**这会触发原快捷键的动作。** 识别成功后，在对应程序里改键，回到这里点「重新检测」。[查看操作和限制](QUICKSTART.md#查出哪个程序占用了快捷键)
 
 ## 窗口和桌面
 

@@ -1,42 +1,37 @@
-# Maasdocks 0.8.6
+# Maasdocks 0.8.7
 
-**从一张卡片开始。** 这次可以只装搜索、只装收藏，或自己组合 14 项功能。初次使用或升级后第一次打开设置时，会显示上手指南。
+**快捷键被占用时，现在能查到接收程序。** 本版还改进了桌面图标的手动摆放、文件夹映射、贴边收藏和资源管理器侧栏。
 
-[下载完整版 · 207.5 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Setup.exe)　·　[下载轻量版 · 47.7 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Lite-Setup.exe)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/v0.8.6/QUICKSTART.md)
+[下载完整版 · 207.6 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe)　·　[下载轻量版 · 47.8 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/v0.8.7/QUICKSTART.md)
 
-![总览，只有 Aster 与 Atlas 处于开启状态](https://raw.githubusercontent.com/Utopian1025/Docks-releases/v0.8.6/assets/overview-086.png)
+## 查出哪个程序在用快捷键
 
-## 按需安装
+1. 在「工具箱 → 快捷键冲突检查 → 立即检查」中选好组合键，点「检测」。也可以从「快捷键」页的冲突行点「查占用」。这一步不会执行原来的快捷键。
+2. 如果列表有「设置线索」，可以先去 Everything 或 PowerToys 的对应设置核对。要确认接收方，点「定位占用程序」，出现提示后 12 秒内按一次组合键。**原程序的动作也会执行**，不确定后果时请取消。
+3. 确认后可查看程序文件名、进程号和文件位置。切换到该程序改键或关闭相应绑定，保存后回到 Maasdocks 点「重新检测」。Maasdocks 自己的绑定可以直接修改。
 
-- **灰色卡片** 还没安装。点「安装」后图标变成彩色，保持关闭。也可点「选择功能」一次安装并开启多项。
-- **彩色卡片** 点卡片进入设置，右上角开关负责启停。已开启的功能可从 ↗、快捷键或对应的桌面入口调用，实际操作在独立窗口或桌面进行。
-- **组合使用** 开启 Atlas 和 Aster 后，在搜索结果里直接收藏，在 Orbit 圆盘里搜索收藏文件夹。关掉一项，另一项继续工作，相关联动随之收起。
-- **卸载一项** 点「… → 卸载」。默认保留此功能的设置与数据。需要清除时，看清范围再二次确认。原文件、已输出的文档、共用账号与历史备份保留。共用运行文件在最后一项卸载时移除，基础程序与恢复入口仍保留。
+定位使用按需启动的 32 位和 64 位诊断组件，只核对此次选择的全局热键通知。隐私模式跳过其他程序的设置核对。权限不同、程序自行拦截、系统保留或组件加载失败时，可能无法确认接收方。
 
-## 桌面、搜索和收藏
+## DeskLayer 桌面
 
-- Harbor 提供贴顶菜单、程序坞、启动台、后台应用与音量面板，可选择接替 Windows 任务栏。灵动岛可固定 Maasdocks 活动，其他应用的消息仍在 Windows 通知中心查看。
-- Prism 可以接管 Alt + Tab，按应用分组，滚轮翻看组内窗口。优化了反复切换应用的响应速度。台前调度可单独开启，把暂时不用的窗口收在屏幕侧边。
-- Aster 统一管理圆盘、边缘抽屉、资源管理器边栏和另存为快跳。把网页地址、文件或文件夹拖到圆心即可收藏。**选中文件后右拖到目标文件夹会移动原件。**
-- Atlas 减少大目录中少量文件更新时的重复读写，修复部分快捷方式图标缺失。已选的 Everything 服务无响应时，Atlas 会暂用本机索引，避免逐字等待。项目全文检索仍需指定目录，结果取决于索引进度、权限、格式和云盘文件的可用性。
-- 调整 DeskLayer 文件操作、常用文档速览、截图和批处理工具。文件或文件夹的 Maasdocks 命令集中在同一个右键子菜单。
-- 批量建目录和资料清单在执行前复核预览依据。修复小窗口下 ZIP 与转 PDF 的文件列表被裁切的问题。
+- 在未归组图标的右键菜单选「桌面图标排列 → 手动自由摆放」。拖动时保留抓取位置，单个图标可与另一个交换位置，多选可一起移动。图标选中边框统一为正方形，指向可查看长名称。
+- 普通 Delete 将文件移到回收站。Shift + Delete 会先询问是否永久删除，默认取消。
+- 从文件夹右键创建映射时显示结果。已有映射可定位到所在页。启用 Shelf 和 DeskLayer 后，也能从侧栏「… → 将当前目录映射到桌面」操作。
+- 修复壁纸遮住图标层、窗口最小化和退出 Peek 后图标未恢复的情况。在「DeskLayer → 设置 → 桌面页面 → 桌面显示」可关闭双击空白隐藏，或点「恢复桌面显示」。
 
-## 使用时请留意
+## Aster 收藏
 
-- 启用多项桌面功能并整理数百万个文件名时，后台索引和全屏启动台仍会占用较多内存。一次开启 13 项功能的测试中，主程序私有内存约 650 MiB。只需搜索或收藏时，可以从总览单独开启这两项。
-- 首次打开搜索或切换大量应用时仍可能有短暂停顿。Everything 服务超时后 Atlas 会显示自己索引中的结果，范围和语法可能有差异。
-- 外部 AI 服务需要单独配置和授权。受保护的文档、未下载的云文件和部分第三方窗口可能无法完整预览或操作。
+- 贴边半圆与完整圆盘沿用相同直径，展开后隐藏圆形把手。右击边缘细条，在「贴边形态」切换到「竖向收藏栏」。
+- Shelf 贴合资源管理器窗口。拖边缘可调宽，双击边缘恢复默认。展开菜单或拖放时保持可见。
+- 网址收藏在缺少图标或缓存损坏时可以重新获取站点图标。隐私模式下不自动联网，部分需要登录的网站无法获取图标。
 
-## 安装与校验
+## 安装和更新
 
-适用于 Windows 10 / 11 x64，需要 .NET Framework 4.8 和 Microsoft Edge WebView2。完整版带本机中英翻译模型，轻量版保留增强 OCR。安装包大小包含备选组件。全新安装只部署设置中心和基础文件。需要离线增装时请保留同版安装包。
+适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 Microsoft Edge WebView2。完整版含本机中英翻译模型，轻量版保留增强 OCR。已安装用户可从「总览 → 常规设置 → 检查更新」升级，或在原 Windows 账户运行安装程序。升级沿用原有目录和功能选择，无需先卸载。
 
-升级前保存当前工作。使用「检查更新」或在原 Windows 账户运行安装包，无需先卸载。升级会备份旧版并沿用现有设置。首次从旧版升级后，已关闭的功能仍处于关闭状态，可再单独卸载。系统快捷键若已被占用，可在「快捷键」中改用其他组合。
-
-更新清单有专用签名，安装包尚无 Windows 发布者证书。下载后可核对 [完整版校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Setup.exe.sha256) 和 [轻量版校验文件](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.6/Maasdocks-0.8.6-win-x64-Lite-Setup.exe.sha256)。
+更新清单带签名，安装程序没有 Windows 发布者证书。可核对 [完整版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe.sha256) 和 [轻量版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe.sha256)。
 
 ```text
-89dbcdc06636f1a14eaa6338b67c4150a717bdf578e9152d205ac430050c6ceb  Maasdocks-0.8.6-win-x64-Setup.exe
-38cd5805da3c015eb52ac0e6478bc3e916aafcd03875d269ef98c8bd1a0676d4  Maasdocks-0.8.6-win-x64-Lite-Setup.exe
+06d7c751aaca5d979a71485f7c44a43b7d240114b866620423b95a82a2762fcb  Maasdocks-0.8.7-win-x64-Setup.exe
+767e75879fc31708e765c8f15add243082b2d7ed5bcde3128ef5a9aa0dc65715  Maasdocks-0.8.7-win-x64-Lite-Setup.exe
 ```
