@@ -4,11 +4,11 @@
 
 <p align="center">在 Windows 上整理桌面、归档资料、查找文件。14 个功能，按需安装。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Setup.exe"><strong>下载完整版 0.8.11</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.13/Maasdocks-0.8.13-win-x64-Setup.exe"><strong>下载完整版 0.8.13</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.13/Maasdocks-0.8.13-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![总览示例，Aster 和 Atlas 开启，DeskLayer、Harbor 和资料清单已安装但关闭，其他功能可按需安装](assets/overview-086.png)
 
-**0.8.11 更新**　[自由摆放桌面图标](QUICKSTART.md#文件操作)　·　[统一视图和间距](QUICKSTART.md#统一视图和间距)　·　[直接映射文件夹](QUICKSTART.md#直接把一个文件夹映射到桌面)
+**0.8.13 更新**　[桌面图标首尾行与分区避让](QUICKSTART.md#文件操作)　·　[PDF 速览](QUICKSTART.md#让速览适应文件)　·　[文件校验](RELEASE-NOTES.md#文件校验)
 
 ## 从一项功能开始
 
