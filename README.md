@@ -4,11 +4,11 @@
 
 <p align="center">在 Windows 上整理桌面、归档资料、查找文件。14 个功能，按需安装。</p>
 
-<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe"><strong>下载完整版 0.8.7</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
+<p align="center"><a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Setup.exe"><strong>下载完整版 0.8.11</strong></a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Lite-Setup.exe"><strong>下载轻量版</strong></a>　 · 　<a href="QUICKSTART.md">上手指南</a>　 · 　<a href="RELEASE-NOTES.md">版本与校验</a>　 · 　<a href="https://github.com/Utopian1025/Docks-releases/issues">反馈问题</a></p>
 
 ![总览示例，Aster 和 Atlas 开启，DeskLayer、Harbor 和资料清单已安装但关闭，其他功能可按需安装](assets/overview-086.png)
 
-**0.8.7 新增**　[定位快捷键占用程序](QUICKSTART.md#查出哪个程序占用了快捷键)　·　[手动摆放桌面图标](QUICKSTART.md#文件操作)　·　[贴边竖向收藏栏](QUICKSTART.md#aster-收藏和-orbit-圆盘)
+**0.8.11 更新**　[自由摆放桌面图标](QUICKSTART.md#文件操作)　·　[统一视图和间距](QUICKSTART.md#统一视图和间距)　·　[直接映射文件夹](QUICKSTART.md#直接把一个文件夹映射到桌面)
 
 ## 从一项功能开始
 
@@ -31,6 +31,7 @@
 | 随手收藏网页和文件 | 开启 **Aster**，按 Ctrl + Alt + D，将浏览器地址、文件或文件夹拖到 **Orbit 圆心**。只加收藏，原件留在原处。 |
 | 把资料放进项目目录 | 在 Aster 中开启右拖手势。选好文件，右拖呼出圆盘，悬停进入子目录。**在目标处松开会移动原件**，放弃请按 Esc。 |
 | 在另存为时跳到项目 | 在 **Relay** 中选择已打开目录、收藏或桌面。还可以从 **Shelf** 资源管理器边栏和 **Edge** 边缘抽屉访问同一套收藏。 |
+| 摆放桌面图标 | 右击未归组图标，选「桌面图标排列 → 自由摆放」。按虚线框放置，Ctrl + Z 撤销刚完成的移动。 |
 | 整理桌面 | 开启 **DeskLayer**。右击文件夹创建映射分区，拖动标题合并标签。双击映射空白打开当前文件夹，Alt + 右拖可切换分区和受管桌面图标所在的页面。 |
 | 预览再决定是否打开 | 开启 **速览**，选中文件后按空格。支持多页 PDF、常见 Office 文档、邮件、图片和压缩包。 |
 | 识字和翻译 | 开启 **截图与翻译**。Ctrl + Alt + A 截图，Ctrl + Alt + O 识字，Ctrl + Alt + T 翻译。可在图片上看译文或分栏对照。 |

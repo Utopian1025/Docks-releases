@@ -1,37 +1,40 @@
-# Maasdocks 0.8.7
+# Maasdocks 0.8.11
 
-**快捷键被占用时，现在能查到接收程序。** 本版还改进了桌面图标的手动摆放、文件夹映射、贴边收藏和资源管理器侧栏。
+**桌面图标按虚线框落位，所有分区可以统一视图和间距。** 本版修复了空位无法放置、松手时图标跳走和重新加载后移位的问题。
 
-[下载完整版 · 207.6 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe)　·　[下载轻量版 · 47.8 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/v0.8.7/QUICKSTART.md)
+[下载完整版 · 207.6 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Setup.exe)　·　[下载轻量版 · 47.8 MiB](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Lite-Setup.exe)　·　[快速上手](https://github.com/Utopian1025/Docks-releases/blob/v0.8.11/QUICKSTART.md)
 
-## 查出哪个程序在用快捷键
+## DeskLayer 桌面整理
 
-1. 在「工具箱 → 快捷键冲突检查 → 立即检查」中选好组合键，点「检测」。也可以从「快捷键」页的冲突行点「查占用」。这一步不会执行原来的快捷键。
-2. 如果列表有「设置线索」，可以先去 Everything 或 PowerToys 的对应设置核对。要确认接收方，点「定位占用程序」，出现提示后 12 秒内按一次组合键。**原程序的动作也会执行**，不确定后果时请取消。
-3. 确认后可查看程序文件名、进程号和文件位置。切换到该程序改键或关闭相应绑定，保存后回到 Maasdocks 点「重新检测」。Maasdocks 自己的绑定可以直接修改。
+- **图标在当前页自动恢复。** 返回桌面、从睡眠恢复或切页中断后，DeskLayer 会核对图标是否仍能在原位点击。遇到画面丢失会在原页重绘，保留图标位置和主动隐藏设置。目录第一次读空时会再确认一次。
+- 右击未归组图标，选「桌面图标排列 → 自由摆放」。从图标或文件名起拖，松手时保留抓取位置。已经收入分区的图标不会继续挡住旧位置。拖到另一个图标上可以交换位置，按 Esc 可取消拖动，刚放下后可按 Ctrl + Z 撤销本页上一次移动。
+- **网格对齐** 支持在图标之间留空。本版改进了分区边缘、狭窄空位和多选拖放的定位。开启自动排列后手动拖动，会切换到网格对齐。
+- 右击分区空白处，在「视图与排序」下选择「文件视图」或「紧凑度」，再选 **「应用到全部分区…」**。所选设置会应用到所有页面、标签和新建分区，原有排序和图标大小保持不变。
+- 首次创建**文件夹映射**时会显示进度和结果。再次选择同一目录会定位到已有分区。启用 Shelf 后，可在资源管理器选中文件夹，点侧栏顶部的「将所选文件夹映射到桌面」。侧栏较窄时从「…」进入。
+- 连续切换桌面时可以更快地反向翻页。修复了动画窗口失效时桌面内容可能暂时消失的问题。
 
-定位使用按需启动的 32 位和 64 位诊断组件，只核对此次选择的全局热键通知。隐私模式跳过其他程序的设置核对。权限不同、程序自行拦截、系统保留或组件加载失败时，可能无法确认接收方。
+## Atlas 搜索与 Aster 收藏
 
-## DeskLayer 桌面
+- 减少连续输入、切换聚焦与详表时的等待。索引在后台更新时尽量保持当前选择和滚动位置。
+- 改进网页快捷方式的识别和网址图标的获取。部分需登录或限制访问的网站可能仍使用默认图标。
 
-- 在未归组图标的右键菜单选「桌面图标排列 → 手动自由摆放」。拖动时保留抓取位置，单个图标可与另一个交换位置，多选可一起移动。图标选中边框统一为正方形，指向可查看长名称。
-- 普通 Delete 将文件移到回收站。Shift + Delete 会先询问是否永久删除，默认取消。
-- 从文件夹右键创建映射时显示结果。已有映射可定位到所在页。启用 Shelf 和 DeskLayer 后，也能从侧栏「… → 将当前目录映射到桌面」操作。
-- 修复壁纸遮住图标层、窗口最小化和退出 Peek 后图标未恢复的情况。在「DeskLayer → 设置 → 桌面页面 → 桌面显示」可关闭双击空白隐藏，或点「恢复桌面显示」。
+## 工具工坊
 
-## Aster 收藏
-
-- 贴边半圆与完整圆盘沿用相同直径，展开后隐藏圆形把手。右击边缘细条，在「贴边形态」切换到「竖向收藏栏」。
-- Shelf 贴合资源管理器窗口。拖边缘可调宽，双击边缘恢复默认。展开菜单或拖放时保持可见。
-- 网址收藏在缺少图标或缓存损坏时可以重新获取站点图标。隐私模式下不自动联网，部分需要登录的网站无法获取图标。
+- 保存工具时，如果文件正被短暂读取，程序会自动重试。持续占用时保留原文件并提示保存失败。
 
 ## 安装和更新
 
-适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 Microsoft Edge WebView2。完整版含本机中英翻译模型，轻量版保留增强 OCR。已安装用户可从「总览 → 常规设置 → 检查更新」升级，或在原 Windows 账户运行安装程序。升级沿用原有目录和功能选择，无需先卸载。
+适用于 Windows 10 / 11 x64，需 .NET Framework 4.8 和 Microsoft Edge WebView2。完整版包含本机中英翻译模型，轻量版保留增强 OCR。已安装用户可从「总览 → 常规设置 → 检查更新」升级，或在原 Windows 账户运行对应安装程序。无需先卸载，升级沿用原有目录和功能选择。
 
-更新清单带签名，安装程序没有 Windows 发布者证书。可核对 [完整版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Setup.exe.sha256) 和 [轻量版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.7/Maasdocks-0.8.7-win-x64-Lite-Setup.exe.sha256)。
+### 已知限制
+
+软件首次启动、首次唤出搜索和快速连续操作时可能短暂停顿。部分资源管理器扩展会延缓完整右键菜单的出现。启用 Shelf 后也可从侧栏创建映射。
+
+### 文件校验
+
+更新清单带签名，安装程序没有 Windows 发布者证书。可核对 [完整版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Setup.exe.sha256) 和 [轻量版 SHA-256](https://github.com/Utopian1025/Docks-releases/releases/download/v0.8.11/Maasdocks-0.8.11-win-x64-Lite-Setup.exe.sha256)。
 
 ```text
-06d7c751aaca5d979a71485f7c44a43b7d240114b866620423b95a82a2762fcb  Maasdocks-0.8.7-win-x64-Setup.exe
-767e75879fc31708e765c8f15add243082b2d7ed5bcde3128ef5a9aa0dc65715  Maasdocks-0.8.7-win-x64-Lite-Setup.exe
+a8c028e7c4e0300c076f6b14b953abd16beccfdb9c70efbd29ee8be473ff0c17  Maasdocks-0.8.11-win-x64-Setup.exe
+3924b1a86411297c26f7bf5907421206f9c10c1178e999121a0a55a17e6e1d5d  Maasdocks-0.8.11-win-x64-Lite-Setup.exe
 ```
